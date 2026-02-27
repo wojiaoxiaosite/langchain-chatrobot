@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-community
+python-dotenv
+streamlit
+pydantic
+pydantic-settings
+dashscope
